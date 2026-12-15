@@ -7,7 +7,7 @@ plugins:
 checks:
   file-lines:
     config:
-      threshold: 300
+      threshold: 300  
   method-lines:
     config:
       threshold: 30
