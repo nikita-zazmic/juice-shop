@@ -2,7 +2,7 @@ version: "2"
 plugins:
   fixme:
     enabled: true
-  duplication:
+  duplication: 
     enabled: true
 checks:
   file-lines:
